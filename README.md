@@ -49,7 +49,7 @@ The system provides:
 
 ## 📊 Dataset
 
-**AI4I 2020 Predictive Maintenance Dataset**
+**Dataset_System_failure(AI4I 2020 Predictive Maintenance Dataset)**
 
 Source: UCI Machine Learning Repository
 
@@ -208,4 +208,4 @@ DOI: https://doi.org/10.24432/C5HS5C
 
 ---
 
-**Built with ❤️ by Team SentinelAI**
+**Built with ❤️ by Team Syntax Overloaded**

@@ -8,7 +8,7 @@ SentinelAI is an AI-powered predictive maintenance system that analyses industri
 
 ## 🚀 Live Demo
 
-Try SentinelAI here:
+Try SentinelAI here: https://sentinelai-prediction-of-system-failure.streamlit.app/
 
 
 ## 🚨 Problem Statement

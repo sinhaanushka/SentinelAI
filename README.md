@@ -120,7 +120,7 @@ Used for anomaly detection to identify unusual sensor patterns that may require 
 machine health analysis.png
 
 ### Maintenance Recommendations
-![Maintenance Recommendations](screenshots/maintenance-recommendations.png)
+![Maintenance Recommendations](screenshots/maintenance recommendations.png)
 
 ## 💻 Installation and Setup
 

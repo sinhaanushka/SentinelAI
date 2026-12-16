@@ -111,16 +111,6 @@ Used for anomaly detection to identify unusual sensor patterns that may require 
 6. **Maintenance Recommendations:** The system generates rule-based maintenance suggestions.
 7. **Visualization:** Results are displayed through an interactive Streamlit dashboard.
 
-## 📸 Dashboard Preview
-
-### Machine Sensor Input
-
-
-### Machine Health Analysis
-![Machine Health Analysis](screenshots/machine-health-analysis.webp)
-
-### Maintenance Recommendations
-![Maintenance Recommendations](screenshots/maintenance recommendations.png)
 
 ## 💻 Installation and Setup
 

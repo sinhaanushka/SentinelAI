@@ -114,10 +114,10 @@ Used for anomaly detection to identify unusual sensor patterns that may require 
 ## 📸 Dashboard Preview
 
 ### Machine Sensor Input
-screenshots/Machine sensor input.png
+
 
 ### Machine Health Analysis
-![machine health analysis](screenshots/machine health analysis.png)
+machine health analysis.png
 
 ### Maintenance Recommendations
 ![Maintenance Recommendations](screenshots/maintenance-recommendations.png)

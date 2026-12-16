@@ -114,7 +114,7 @@ Used for anomaly detection to identify unusual sensor patterns that may require 
 ## 📸 Dashboard Preview
 
 ### Machine Sensor Input
-Machine sensor input.png
+screenshots/Machine sensor input.png
 
 ### Machine Health Analysis
 ![Machine Health Analysis](screenshots/machine-health-analysis.png)

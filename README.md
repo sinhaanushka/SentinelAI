@@ -113,10 +113,8 @@ Used for anomaly detection to identify unusual sensor patterns that may require 
 
 ## 📸 Dashboard Preview
 
-<!-- Add your dashboard screenshots in the screenshots folder and update these image paths. -->
-
 ### Machine Sensor Input
-![Machine Sensor Input](screenshots/sensor-input.png)
+Machine sensor input.png
 
 ### Machine Health Analysis
 ![Machine Health Analysis](screenshots/machine-health-analysis.png)

@@ -6,7 +6,7 @@ SentinelAI is an AI-powered predictive maintenance system that analyses industri
 
 ---
 
-🚀 Live Demo
+## 🚀 Live Demo
 
 Try SentinelAI here:
 
@@ -129,7 +129,7 @@ Used for anomaly detection to identify unusual sensor patterns that may require 
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/SentinelAI.git
+git clone https://github.com/sinhaanushka/SentinelAI.git
 ```
 
 ### Step 2: Navigate to the Project Folder
@@ -188,9 +188,9 @@ The trained model files and feature importance file are required to run the dash
 
 | Team Member | GitHub Profile |
 |---|---|
-| Member 1 – [Name] | [GitHub Profile URL] |
-| Member 2 – [Name] | [GitHub Profile URL] |
-| Member 3 – [Name] | [GitHub Profile URL] |
+| Anushka Sinha | [GitHub Profile URL] |
+| Srijoyee Ghosh | [GitHub Profile URL] |
+| Madhumanti Deb | [GitHub Profile URL] |
 
 ## 🔮 Future Scope
 

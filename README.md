@@ -117,7 +117,7 @@ Used for anomaly detection to identify unusual sensor patterns that may require 
 
 
 ### Machine Health Analysis
-machine health analysis.png
+![Machine Health Analysis](screenshots/machine-health-analysis.webp)
 
 ### Maintenance Recommendations
 ![Maintenance Recommendations](screenshots/maintenance recommendations.png)

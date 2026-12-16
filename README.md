@@ -117,7 +117,7 @@ Used for anomaly detection to identify unusual sensor patterns that may require 
 screenshots/Machine sensor input.png
 
 ### Machine Health Analysis
-![Machine Health Analysis](screenshots/machine-health-analysis.png)
+![machine health analysis](screenshots/machine health analysis.png)
 
 ### Maintenance Recommendations
 ![Maintenance Recommendations](screenshots/maintenance-recommendations.png)
@@ -175,9 +175,9 @@ SentinelAI/
 ├── feature_importance.csv
 │
 └── screenshots/
-    ├── sensor-input.png
-    ├── machine-health-analysis.png
-    └── maintenance-recommendations.png
+    ├── Machine sensor input.png
+    ├── machine health analysis.png
+    └── maintenance recommendations.png
 ```
 
 The trained model files and feature importance file are required to run the dashboard.

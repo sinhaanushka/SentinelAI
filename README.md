@@ -186,7 +186,7 @@ The trained model files and feature importance file are required to run the dash
 
 | Team Member | GitHub Profile |
 |---|---|
-| Anushka Sinha | [GitHub Profile URL] |
+| Anushka Sinha | https://github.com/sinhaanushka |
 | Srijoyee Ghosh | [GitHub Profile URL] |
 | Madhumanti Deb | [GitHub Profile URL] |
 

@@ -6,6 +6,11 @@ SentinelAI is an AI-powered predictive maintenance system that analyses industri
 
 ---
 
+🚀 Live Demo
+
+Try SentinelAI here:
+
+
 ## 🚨 Problem Statement
 
 Unexpected machine breakdowns in industrial environments can lead to production delays, equipment damage, increased maintenance costs, and operational disruptions.
@@ -49,7 +54,7 @@ The system provides:
 
 ## 📊 Dataset
 
-**Dataset_System_failure(AI4I 2020 Predictive Maintenance Dataset)**
+**Dataset_System_failure (AI4I 2020 Predictive Maintenance Dataset)**
 
 Source: UCI Machine Learning Repository
 
